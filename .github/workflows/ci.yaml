@@ -69,7 +69,7 @@ jobs:
 
     services:
       postgres:
-        image: postgres:16
+        image: postgres:19
         env:
           POSTGRES_HOST_AUTH_METHOD: trust
         ports:
