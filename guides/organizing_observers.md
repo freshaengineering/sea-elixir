@@ -100,6 +100,6 @@ module that describes the rules governing this aspect of your application and wi
 compact references to it all over the project.
 
 [getting started guide]: getting_started.html
-[`InvoicingApp.Analytics.Observer`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/analytics/observer.ex
-[`InvoicingApp.Customers.InvoiceCreatedObserver`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/customers/invoice_created_observer.ex
-[`InvoicingApp.Inventory.InvoiceCreatedObserver`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/inventory/invoice_created_observer.ex
+[`InvoicingApp.Analytics.Observer`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/analytics/observer.ex
+[`InvoicingApp.Customers.InvoiceCreatedObserver`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/customers/invoice_created_observer.ex
+[`InvoicingApp.Inventory.InvoiceCreatedObserver`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/inventory/invoice_created_observer.ex

@@ -1,9 +1,8 @@
 # Sea for Elixir
 
 [![Hex version badge](https://img.shields.io/hexpm/v/sea.svg)](https://hex.pm/packages/sea)
-[![License badge](https://img.shields.io/github/license/surgeventures/sea-elixir.svg)](https://github.com/surgeventures/sea-elixir/blob/master/LICENSE.md)
-[![Build status badge](https://img.shields.io/circleci/project/github/surgeventures/sea-elixir/master.svg)](https://circleci.com/gh/surgeventures/sea-elixir/tree/master)
-[![Code coverage badge](https://img.shields.io/codecov/c/github/surgeventures/sea-elixir/master.svg)](https://codecov.io/gh/surgeventures/sea-elixir/branch/master)
+[![License badge](https://img.shields.io/github/license/freshaengineering/sea-elixir.svg)](https://github.com/freshaengineering/sea-elixir/blob/master/LICENSE.md)
+[![CI](https://github.com/freshaengineering/sea-elixir/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/freshaengineering/sea-elixir/actions/workflows/ci.yaml)
 
 Sea facilitates and abstracts away side-effects - an important aspect of your Elixir applications
 that often gets lost between the lines. It does so in a way loosely inspired by the observer pattern
@@ -89,4 +88,4 @@ itself and its impact on your codebase.
 [Composing transactions]: https://hexdocs.pm/sea/composing_transactions.html
 [Testing]: https://hexdocs.pm/sea/testing.html
 [API reference]: https://hexdocs.pm/sea/api-reference.html
-[invoicing_app]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app
+[invoicing_app]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app

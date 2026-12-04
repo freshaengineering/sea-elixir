@@ -15,7 +15,7 @@ defmodule InvoicingApp.Sales.Invoice do
     %__MODULE__{
       product_id: Keyword.fetch!(params, :product_id),
       customer_id: Keyword.fetch!(params, :customer_id),
-      number: UUID.uuid4()
+      number: Ecto.UUID.generate()
     }
   end
 end

@@ -1,4 +1,4 @@
-use Mix.Config
+import Config
 
 config :invoicing_app,
   ecto_repos: [InvoicingApp.Repo]

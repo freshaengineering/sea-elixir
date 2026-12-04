@@ -110,5 +110,5 @@ And finally, let's ensure that observers are in place to handle the external sid
 That's it - the side-effect has been properly facilitated and all the perks presented in [motivation
 section of the readme] are applied in full force.
 
-[invoicing_app]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app
+[invoicing_app]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app
 [motivation section of the readme]: readme.html#motivation

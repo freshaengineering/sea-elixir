@@ -167,4 +167,4 @@ In the end, all the world changes in your side-effects will fall into one of thr
 - external changes made eagerly that are OK to get triggered in failed transaction
 - database artifact producers for sake of delegating actual external changes elsewhere
 
-[invoicing_app]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app
+[invoicing_app]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app
