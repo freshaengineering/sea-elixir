@@ -57,6 +57,6 @@ A complete end-to-end example on side-effect unit and integration testing may be
 [invoicing_app] example. Specifically, test cases within [test/unit] and [test/integration]
 directories depict both approaches described above.
 
-[invoicing_app]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app
-[test/unit]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/test/unit
-[test/integration]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/test/integration
+[invoicing_app]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app
+[test/unit]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/test/unit
+[test/integration]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/test/integration

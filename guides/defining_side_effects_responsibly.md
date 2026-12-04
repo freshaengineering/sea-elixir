@@ -68,6 +68,6 @@ that's the case of [`CreateInvoiceServiceTest`] test which deeply cares about th
 `stock_cannot_be_negative` constraint.
 
 [model callbacks banished from Ecto]: http://blog.plataformatec.com.br/2015/12/ecto-v1-1-released-and-ecto-v2-0-plans
-[`CreateInvoiceService`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/sales/create_invoice_service.ex
-[`InvoiceCreatedSignal`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/sales/invoice_created_signal.ex
-[`CreateInvoiceServiceTest`]: https://github.com/surgeventures/sea-elixir/tree/master/examples/invoicing_app/test/unit/invoicing_app/sales/create_invoice_service_test.exs
+[`CreateInvoiceService`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/sales/create_invoice_service.ex
+[`InvoiceCreatedSignal`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/lib/invoicing_app/sales/invoice_created_signal.ex
+[`CreateInvoiceServiceTest`]: https://github.com/freshaengineering/sea-elixir/tree/master/examples/invoicing_app/test/unit/invoicing_app/sales/create_invoice_service_test.exs

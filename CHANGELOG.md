@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Require Elixir `~> 1.18`
+
 ## 0.5.0
 
 - Bumped mox dependency version to `~>1.0`
@@ -14,7 +16,7 @@
 
 - Added *Defining side-effects responsibly* guide
 - Added *Composing transactions* guide
-- Removed `Sea.Signal.emit_within/1`
+- Removed `emit_within/1` from `Sea.Signal`
 
 ## 0.2.0
 

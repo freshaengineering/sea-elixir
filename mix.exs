@@ -7,10 +7,9 @@ defmodule Sea.MixProject do
     [
       app: :sea,
       version: @version,
-      elixir: "~> 1.6",
+      elixir: "~> 1.18",
       deps: deps(),
       test_coverage: [tool: ExCoveralls],
-      preferred_cli_env: preferred_cli_env(),
 
       # Hex
       description: "Side-effect abstraction - signal and observe your side-effects like a pro",
@@ -20,6 +19,10 @@ defmodule Sea.MixProject do
       name: "Sea",
       docs: docs()
     ]
+  end
+
+  def cli do
+    [preferred_envs: preferred_envs()]
   end
 
   def application do
@@ -34,16 +37,16 @@ defmodule Sea.MixProject do
 
   defp deps do
     [
-      {:credo, "~> 1.5", only: [:dev, :test]},
-      {:dialyxir, "~> 1.0", only: :dev, runtime: false},
-      {:ex_doc, "~> 0.19", only: :dev, runtime: false},
-      {:excoveralls, "~> 0.10", only: :test},
-      {:junit_formatter, "~> 3.3", only: :test},
+      {:credo, "~> 1.7", only: [:dev, :test]},
+      {:dialyxir, "~> 1.4", only: :dev, runtime: false},
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
+      {:excoveralls, "~> 0.18", only: :test},
+      {:junit_formatter, "~> 3.4", only: :test},
       {:mox, "~> 1.0", optional: true}
     ]
   end
 
-  defp preferred_cli_env do
+  defp preferred_envs do
     [
       coveralls: :test,
       "coveralls.detail": :test,
@@ -57,7 +60,7 @@ defmodule Sea.MixProject do
       maintainers: ["Karol Słuszniak"],
       licenses: ["MIT"],
       links: %{
-        "GitHub" => "https://github.com/surgeventures/sea-elixir",
+        "GitHub" => "https://github.com/freshaengineering/sea-elixir",
         "Shedul" => "https://www.shedul.com"
       },
       files: ~w(.formatter.exs mix.exs LICENSE.md README.md CHANGELOG.md lib)
@@ -69,7 +72,7 @@ defmodule Sea.MixProject do
       main: "readme",
       source_ref: "v#{@version}",
       canonical: "http://hexdocs.pm/sea",
-      source_url: "https://github.com/surgeventures/sea-elixir",
+      source_url: "https://github.com/freshaengineering/sea-elixir",
       extras: extras(),
       groups_for_extras: groups_for_extras()
     ]

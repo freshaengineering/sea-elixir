@@ -5,10 +5,11 @@ defmodule InvoicingApp.MixProject do
     [
       app: :invoicing_app,
       version: "0.1.0",
-      elixir: "~> 1.6",
+      elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       elixirc_paths: elixirc_paths(Mix.env()),
-      deps: deps()
+      deps: deps(),
+      aliases: aliases()
     ]
   end
 
@@ -24,12 +25,15 @@ defmodule InvoicingApp.MixProject do
 
   defp deps do
     [
-      {:ecto_sql, "~> 3.0"},
-      {:ex_machina, "~> 2.2", only: :test},
-      {:mox, "~> 0.4", only: :test},
-      {:postgrex, "~> 0.14"},
-      {:sea, path: "../.."},
-      {:uuid, "~> 1.1"}
+      {:ecto_sql, "~> 3.15"},
+      {:ex_machina, "~> 2.8", only: :test},
+      {:mox, "~> 1.2", only: :test},
+      {:postgrex, "~> 0.23"},
+      {:sea, path: "../.."}
     ]
+  end
+
+  defp aliases do
+    [test: ["ecto.create --quiet", "ecto.migrate --quiet", "test"]]
   end
 end
