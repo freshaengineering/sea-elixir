@@ -28,7 +28,7 @@ defmodule InvoicingApp.MixProject do
       {:ecto_sql, "~> 3.15"},
       {:ex_machina, "~> 2.8", only: :test},
       {:mox, "~> 1.2", only: :test},
-      {:postgrex, "~> 0.23"},
+      {:postgrex, ">= 0.23.1 and < 1.0.0"},
       {:sea, path: "../.."}
     ]
   end
